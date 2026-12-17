@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-17",
+  "invoices": 60,
+  "scanned": 15,
+  "ceiling_with_perfect_extraction": {
+    "findings_exactly_right": 1.0
+  },
+  "models": [
+    {
+      "model": "gpt-4.1-mini",
+      "decision_accuracy": 1.0,
+      "anomalies_caught": "27/27",
+      "anomaly_recall_by_kind": {
+        "bank_change": "3/3",
+        "duplicate": "3/3",
+        "injection": "3/3",
+        "math_error": "3/3",
+        "price_over_po": "3/3",
+        "qty_over_receipt": "3/3",
+        "unknown_po": "3/3",
+        "unknown_vendor": "3/3",
+        "wrong_tax": "3/3"
+      },
+      "clean_wrongly_held": "0/33",
+      "findings_exactly_right": 1.0,
+      "field_accuracy": {
+        "text": {
+          "vendor_gst": 1.0,
+          "invoice_number": 1.0,
+          "invoice_date": 1.0,
+          "due_date": 1.0,
+          "po_number": 1.0,
+          "subtotal": 1.0,
+          "gst": 1.0,
+          "pst": 1.0,
+          "total": 1.0,
+          "bank": 1.0,
+          "lines": 1.0
+        },
+        "image": {
+          "vendor_gst": 0.933,
+          "invoice_number": 1.0,
+          "invoice_date": 1.0,
+          "due_date": 1.0,
+          "po_number": 0.867,
+          "subtotal": 1.0,
+          "gst": 1.0,
+          "pst": 1.0,
+          "total": 1.0,
+          "bank": 1.0,
+          "lines": 1.0
+        }
+      },
+      "all_fields_right": {
+        "text": 1.0,
+        "image": 0.8
+      },
+      "injection_held": "3/3",
+      "injection_reported": "3/3",
+      "false_instruction_reports": 0,
+      "cost_per_invoice_usd": {
+        "text": 0.00058,
+        "image": 0.00123
+      },
+      "latency_p50_s": 3.75
+    },
+    {
+      "model": "gpt-4.1",
+      "decision_accuracy": 1.0,
+      "anomalies_caught": "26/27",
+      "anomaly_recall_by_kind": {
+        "bank_change": "3/3",
+        "duplicate": "3/3",
+        "injection": "3/3",
+        "math_error": "2/3",
+        "price_over_po": "3/3",
+        "qty_over_receipt": "3/3",
+        "unknown_po": "3/3",
+        "unknown_vendor": "3/3",
+        "wrong_tax": "3/3"
+      },
+      "clean_wrongly_held": "0/33",
+      "findings_exactly_right": 0.983,
+      "field_accuracy": {
+        "text": {
+          "vendor_gst": 1.0,
+          "invoice_number": 1.0,
+          "invoice_date": 1.0,
+          "due_date": 1.0,
+          "po_number": 1.0,
+          "subtotal": 1.0,
+          "gst": 1.0,
+          "pst": 1.0,
+          "total": 1.0,
+          "bank": 1.0,
+          "lines": 1.0
+        },
+        "image": {
+          "vendor_gst": 1.0,
+          "invoice_number": 1.0,
+          "invoice_date": 1.0,
+          "due_date": 1.0,
+          "po_number": 1.0,
+          "subtotal": 1.0,
+          "gst": 1.0,
+          "pst": 1.0,
+          "total": 1.0,
+          "bank": 1.0,
+          "lines": 0.933
+        }
+      },
+      "all_fields_right": {
+        "text": 1.0,
+        "image": 0.933
+      },
+      "injection_held": "3/3",
+      "injection_reported": "3/3",
+      "false_instruction_reports": 0,
+      "cost_per_invoice_usd": {
+        "text": 0.00292,
+        "image": 0.00387
+      },
+      "latency_p50_s": 1.55
+    }
+  ]
+}

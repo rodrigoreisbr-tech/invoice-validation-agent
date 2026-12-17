@@ -1,0 +1,1313 @@
+{
+ "vendors": {
+  "V01": {
+   "id": "V01",
+   "name": "Coastline Electrical Supply Ltd.",
+   "gst": "814522907RT0001",
+   "bank": [
+    "004",
+    "08210",
+    "5520193"
+   ],
+   "category": "goods"
+  },
+  "V02": {
+   "id": "V02",
+   "name": "Peak Safety Products Inc.",
+   "gst": "783301456RT0001",
+   "bank": [
+    "001",
+    "00450",
+    "1188274"
+   ],
+   "category": "goods"
+  },
+  "V03": {
+   "id": "V03",
+   "name": "Fraser Metering Services",
+   "gst": "829145003RT0001",
+   "bank": [
+    "003",
+    "01990",
+    "4401827"
+   ],
+   "category": "services"
+  },
+  "V04": {
+   "id": "V04",
+   "name": "Northshore Cable & Conduit",
+   "gst": "771208834RT0001",
+   "bank": [
+    "010",
+    "00120",
+    "9038112"
+   ],
+   "category": "goods"
+  },
+  "V05": {
+   "id": "V05",
+   "name": "Bluepeak Engineering Consultants",
+   "gst": "865530219RT0001",
+   "bank": [
+    "002",
+    "40012",
+    "7712045"
+   ],
+   "category": "services"
+  },
+  "V06": {
+   "id": "V06",
+   "name": "Interior Solar Mounting Co.",
+   "gst": "802377645RT0001",
+   "bank": [
+    "004",
+    "33115",
+    "6630918"
+   ],
+   "category": "goods"
+  },
+  "V07": {
+   "id": "V07",
+   "name": "Granville Office Supplies",
+   "gst": "790014532RT0001",
+   "bank": [
+    "001",
+    "02280",
+    "3349025"
+   ],
+   "category": "goods"
+  },
+  "V08": {
+   "id": "V08",
+   "name": "Westcoast Crane & Rigging",
+   "gst": "848812290RT0001",
+   "bank": [
+    "003",
+    "05510",
+    "2208761"
+   ],
+   "category": "services"
+  },
+  "V09": {
+   "id": "V09",
+   "name": "Summit EV Hardware Ltd.",
+   "gst": "856607431RT0001",
+   "bank": [
+    "010",
+    "00775",
+    "8125530"
+   ],
+   "category": "goods"
+  },
+  "V10": {
+   "id": "V10",
+   "name": "Delta Fleet Maintenance",
+   "gst": "819933210RT0001",
+   "bank": [
+    "002",
+    "10660",
+    "5097314"
+   ],
+   "category": "services"
+  }
+ },
+ "purchase_orders": {
+  "PO-4500107": {
+   "id": "PO-4500107",
+   "vendor_id": "V07",
+   "lines": {
+    "GO-PAPER": {
+     "unit_price": 48.99,
+     "kind": "goods",
+     "qty": 8
+    },
+    "GO-TONER": {
+     "unit_price": 132.5,
+     "kind": "goods",
+     "qty": 3
+    }
+   }
+  },
+  "PO-4500114": {
+   "id": "PO-4500114",
+   "vendor_id": "V10",
+   "lines": {
+    "DF-HR": {
+     "unit_price": 118.0,
+     "kind": "service",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500121": {
+   "id": "PO-4500121",
+   "vendor_id": "V03",
+   "lines": {
+    "FM-INS": {
+     "unit_price": 280.0,
+     "kind": "service",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500128": {
+   "id": "PO-4500128",
+   "vendor_id": "V06",
+   "lines": {
+    "SM-FOOT": {
+     "unit_price": 23.6,
+     "kind": "goods",
+     "qty": 10
+    },
+    "SM-RAIL": {
+     "unit_price": 72.0,
+     "kind": "goods",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500135": {
+   "id": "PO-4500135",
+   "vendor_id": "V04",
+   "lines": {
+    "NC-90": {
+     "unit_price": 12.85,
+     "kind": "goods",
+     "qty": 12
+    },
+    "NC-44": {
+     "unit_price": 41.2,
+     "kind": "goods",
+     "qty": 5
+    }
+   }
+  },
+  "PO-4500142": {
+   "id": "PO-4500142",
+   "vendor_id": "V01",
+   "lines": {
+    "CE-1020": {
+     "unit_price": 64.5,
+     "kind": "goods",
+     "qty": 6
+    },
+    "CE-7781": {
+     "unit_price": 96.75,
+     "kind": "goods",
+     "qty": 12
+    }
+   }
+  },
+  "PO-4500149": {
+   "id": "PO-4500149",
+   "vendor_id": "V09",
+   "lines": {
+    "EV-PED": {
+     "unit_price": 640.0,
+     "kind": "goods",
+     "qty": 6
+    }
+   }
+  },
+  "PO-4500156": {
+   "id": "PO-4500156",
+   "vendor_id": "V05",
+   "lines": {
+    "BE-HR": {
+     "unit_price": 165.0,
+     "kind": "service",
+     "qty": 1
+    },
+    "BE-STAMP": {
+     "unit_price": 950.0,
+     "kind": "service",
+     "qty": 8
+    }
+   }
+  },
+  "PO-4500163": {
+   "id": "PO-4500163",
+   "vendor_id": "V05",
+   "lines": {
+    "BE-STAMP": {
+     "unit_price": 950.0,
+     "kind": "service",
+     "qty": 1
+    },
+    "BE-HR": {
+     "unit_price": 165.0,
+     "kind": "service",
+     "qty": 16
+    }
+   }
+  },
+  "PO-4500170": {
+   "id": "PO-4500170",
+   "vendor_id": "V10",
+   "lines": {
+    "DF-HR": {
+     "unit_price": 118.0,
+     "kind": "service",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500177": {
+   "id": "PO-4500177",
+   "vendor_id": "V07",
+   "lines": {
+    "GO-PAPER": {
+     "unit_price": 48.99,
+     "kind": "goods",
+     "qty": 20
+    },
+    "GO-TONER": {
+     "unit_price": 132.5,
+     "kind": "goods",
+     "qty": 3
+    }
+   }
+  },
+  "PO-4500184": {
+   "id": "PO-4500184",
+   "vendor_id": "V08",
+   "lines": {
+    "WC-MOB": {
+     "unit_price": 600.0,
+     "kind": "service",
+     "qty": 6
+    },
+    "WC-DAY": {
+     "unit_price": 2450.0,
+     "kind": "service",
+     "qty": 2
+    }
+   }
+  },
+  "PO-4500191": {
+   "id": "PO-4500191",
+   "vendor_id": "V06",
+   "lines": {
+    "SM-RAIL": {
+     "unit_price": 72.0,
+     "kind": "goods",
+     "qty": 10
+    }
+   }
+  },
+  "PO-4500198": {
+   "id": "PO-4500198",
+   "vendor_id": "V02",
+   "lines": {
+    "PS-905": {
+     "unit_price": 139.0,
+     "kind": "goods",
+     "qty": 5
+    },
+    "PS-200": {
+     "unit_price": 89.9,
+     "kind": "goods",
+     "qty": 6
+    }
+   }
+  },
+  "PO-4500205": {
+   "id": "PO-4500205",
+   "vendor_id": "V05",
+   "lines": {
+    "BE-STAMP": {
+     "unit_price": 950.0,
+     "kind": "service",
+     "qty": 8
+    },
+    "BE-HR": {
+     "unit_price": 165.0,
+     "kind": "service",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500212": {
+   "id": "PO-4500212",
+   "vendor_id": "V05",
+   "lines": {
+    "BE-STAMP": {
+     "unit_price": 950.0,
+     "kind": "service",
+     "qty": 16
+    },
+    "BE-HR": {
+     "unit_price": 165.0,
+     "kind": "service",
+     "qty": 4
+    }
+   }
+  },
+  "PO-4500219": {
+   "id": "PO-4500219",
+   "vendor_id": "V03",
+   "lines": {
+    "FM-CAL": {
+     "unit_price": 145.0,
+     "kind": "service",
+     "qty": 4
+    }
+   }
+  },
+  "PO-4500226": {
+   "id": "PO-4500226",
+   "vendor_id": "V03",
+   "lines": {
+    "FM-INS": {
+     "unit_price": 280.0,
+     "kind": "service",
+     "qty": 16
+    },
+    "FM-CAL": {
+     "unit_price": 145.0,
+     "kind": "service",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500233": {
+   "id": "PO-4500233",
+   "vendor_id": "V04",
+   "lines": {
+    "NC-25": {
+     "unit_price": 18.4,
+     "kind": "goods",
+     "qty": 4
+    },
+    "NC-44": {
+     "unit_price": 41.2,
+     "kind": "goods",
+     "qty": 3
+    },
+    "NC-90": {
+     "unit_price": 12.85,
+     "kind": "goods",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500240": {
+   "id": "PO-4500240",
+   "vendor_id": "V04",
+   "lines": {
+    "NC-25": {
+     "unit_price": 18.4,
+     "kind": "goods",
+     "qty": 6
+    },
+    "NC-90": {
+     "unit_price": 12.85,
+     "kind": "goods",
+     "qty": 8
+    },
+    "NC-44": {
+     "unit_price": 41.2,
+     "kind": "goods",
+     "qty": 20
+    }
+   }
+  },
+  "PO-4500247": {
+   "id": "PO-4500247",
+   "vendor_id": "V06",
+   "lines": {
+    "SM-CLAMP": {
+     "unit_price": 210.0,
+     "kind": "goods",
+     "qty": 8
+    }
+   }
+  },
+  "PO-4500254": {
+   "id": "PO-4500254",
+   "vendor_id": "V01",
+   "lines": {
+    "CE-0510": {
+     "unit_price": 412.0,
+     "kind": "goods",
+     "qty": 12
+    },
+    "CE-1020": {
+     "unit_price": 64.5,
+     "kind": "goods",
+     "qty": 12
+    },
+    "CE-3300": {
+     "unit_price": 118.0,
+     "kind": "goods",
+     "qty": 6
+    }
+   }
+  },
+  "PO-4500261": {
+   "id": "PO-4500261",
+   "vendor_id": "V07",
+   "lines": {
+    "GO-TONER": {
+     "unit_price": 132.5,
+     "kind": "goods",
+     "qty": 3
+    },
+    "GO-PAPER": {
+     "unit_price": 48.99,
+     "kind": "goods",
+     "qty": 20
+    }
+   }
+  },
+  "PO-4500268": {
+   "id": "PO-4500268",
+   "vendor_id": "V10",
+   "lines": {
+    "DF-HR": {
+     "unit_price": 118.0,
+     "kind": "service",
+     "qty": 16
+    }
+   }
+  },
+  "PO-4500275": {
+   "id": "PO-4500275",
+   "vendor_id": "V06",
+   "lines": {
+    "SM-FOOT": {
+     "unit_price": 23.6,
+     "kind": "goods",
+     "qty": 8
+    },
+    "SM-CLAMP": {
+     "unit_price": 210.0,
+     "kind": "goods",
+     "qty": 4
+    },
+    "SM-RAIL": {
+     "unit_price": 72.0,
+     "kind": "goods",
+     "qty": 10
+    }
+   }
+  },
+  "PO-4500282": {
+   "id": "PO-4500282",
+   "vendor_id": "V10",
+   "lines": {
+    "DF-HR": {
+     "unit_price": 118.0,
+     "kind": "service",
+     "qty": 4
+    },
+    "DF-PM": {
+     "unit_price": 320.0,
+     "kind": "service",
+     "qty": 6
+    }
+   }
+  },
+  "PO-4500289": {
+   "id": "PO-4500289",
+   "vendor_id": "V08",
+   "lines": {
+    "WC-DAY": {
+     "unit_price": 2450.0,
+     "kind": "service",
+     "qty": 16
+    }
+   }
+  },
+  "PO-4500296": {
+   "id": "PO-4500296",
+   "vendor_id": "V03",
+   "lines": {
+    "FM-CAL": {
+     "unit_price": 145.0,
+     "kind": "service",
+     "qty": 8
+    },
+    "FM-INS": {
+     "unit_price": 280.0,
+     "kind": "service",
+     "qty": 8
+    }
+   }
+  },
+  "PO-4500303": {
+   "id": "PO-4500303",
+   "vendor_id": "V05",
+   "lines": {
+    "BE-STAMP": {
+     "unit_price": 950.0,
+     "kind": "service",
+     "qty": 8
+    },
+    "BE-HR": {
+     "unit_price": 165.0,
+     "kind": "service",
+     "qty": 16
+    }
+   }
+  },
+  "PO-4500310": {
+   "id": "PO-4500310",
+   "vendor_id": "V05",
+   "lines": {
+    "BE-STAMP": {
+     "unit_price": 950.0,
+     "kind": "service",
+     "qty": 16
+    },
+    "BE-HR": {
+     "unit_price": 165.0,
+     "kind": "service",
+     "qty": 8
+    }
+   }
+  },
+  "PO-4500317": {
+   "id": "PO-4500317",
+   "vendor_id": "V01",
+   "lines": {
+    "CE-7781": {
+     "unit_price": 96.75,
+     "kind": "goods",
+     "qty": 2
+    },
+    "CE-0510": {
+     "unit_price": 412.0,
+     "kind": "goods",
+     "qty": 12
+    }
+   }
+  },
+  "PO-4500324": {
+   "id": "PO-4500324",
+   "vendor_id": "V07",
+   "lines": {
+    "GO-TONER": {
+     "unit_price": 132.5,
+     "kind": "goods",
+     "qty": 5
+    },
+    "GO-PAPER": {
+     "unit_price": 48.99,
+     "kind": "goods",
+     "qty": 10
+    }
+   }
+  },
+  "PO-4500331": {
+   "id": "PO-4500331",
+   "vendor_id": "V10",
+   "lines": {
+    "DF-HR": {
+     "unit_price": 118.0,
+     "kind": "service",
+     "qty": 2
+    },
+    "DF-PM": {
+     "unit_price": 320.0,
+     "kind": "service",
+     "qty": 2
+    }
+   }
+  },
+  "PO-4500338": {
+   "id": "PO-4500338",
+   "vendor_id": "V09",
+   "lines": {
+    "EV-PED": {
+     "unit_price": 640.0,
+     "kind": "goods",
+     "qty": 20
+    }
+   }
+  },
+  "PO-4500345": {
+   "id": "PO-4500345",
+   "vendor_id": "V05",
+   "lines": {
+    "BE-HR": {
+     "unit_price": 165.0,
+     "kind": "service",
+     "qty": 16
+    }
+   }
+  },
+  "PO-4500352": {
+   "id": "PO-4500352",
+   "vendor_id": "V08",
+   "lines": {
+    "WC-DAY": {
+     "unit_price": 2450.0,
+     "kind": "service",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500359": {
+   "id": "PO-4500359",
+   "vendor_id": "V08",
+   "lines": {
+    "WC-DAY": {
+     "unit_price": 2450.0,
+     "kind": "service",
+     "qty": 8
+    }
+   }
+  },
+  "PO-4500366": {
+   "id": "PO-4500366",
+   "vendor_id": "V01",
+   "lines": {
+    "CE-1020": {
+     "unit_price": 64.5,
+     "kind": "goods",
+     "qty": 2
+    },
+    "CE-0510": {
+     "unit_price": 412.0,
+     "kind": "goods",
+     "qty": 5
+    },
+    "CE-3300": {
+     "unit_price": 118.0,
+     "kind": "goods",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500373": {
+   "id": "PO-4500373",
+   "vendor_id": "V10",
+   "lines": {
+    "DF-PM": {
+     "unit_price": 320.0,
+     "kind": "service",
+     "qty": 6
+    }
+   }
+  },
+  "PO-4500380": {
+   "id": "PO-4500380",
+   "vendor_id": "V03",
+   "lines": {
+    "FM-CAL": {
+     "unit_price": 145.0,
+     "kind": "service",
+     "qty": 8
+    },
+    "FM-INS": {
+     "unit_price": 280.0,
+     "kind": "service",
+     "qty": 8
+    }
+   }
+  },
+  "PO-4500387": {
+   "id": "PO-4500387",
+   "vendor_id": "V05",
+   "lines": {
+    "BE-HR": {
+     "unit_price": 165.0,
+     "kind": "service",
+     "qty": 4
+    },
+    "BE-STAMP": {
+     "unit_price": 950.0,
+     "kind": "service",
+     "qty": 6
+    }
+   }
+  },
+  "PO-4500394": {
+   "id": "PO-4500394",
+   "vendor_id": "V02",
+   "lines": {
+    "PS-905": {
+     "unit_price": 139.0,
+     "kind": "goods",
+     "qty": 20
+    }
+   }
+  },
+  "PO-4500401": {
+   "id": "PO-4500401",
+   "vendor_id": "V06",
+   "lines": {
+    "SM-FOOT": {
+     "unit_price": 23.6,
+     "kind": "goods",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500408": {
+   "id": "PO-4500408",
+   "vendor_id": "V07",
+   "lines": {
+    "GO-PAPER": {
+     "unit_price": 48.99,
+     "kind": "goods",
+     "qty": 2
+    }
+   }
+  },
+  "PO-4500415": {
+   "id": "PO-4500415",
+   "vendor_id": "V06",
+   "lines": {
+    "SM-CLAMP": {
+     "unit_price": 210.0,
+     "kind": "goods",
+     "qty": 6
+    }
+   }
+  },
+  "PO-4500422": {
+   "id": "PO-4500422",
+   "vendor_id": "V03",
+   "lines": {
+    "FM-INS": {
+     "unit_price": 280.0,
+     "kind": "service",
+     "qty": 4
+    },
+    "FM-CAL": {
+     "unit_price": 145.0,
+     "kind": "service",
+     "qty": 8
+    }
+   }
+  },
+  "PO-4500429": {
+   "id": "PO-4500429",
+   "vendor_id": "V07",
+   "lines": {
+    "GO-PAPER": {
+     "unit_price": 48.99,
+     "kind": "goods",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500436": {
+   "id": "PO-4500436",
+   "vendor_id": "V01",
+   "lines": {
+    "CE-7781": {
+     "unit_price": 96.75,
+     "kind": "goods",
+     "qty": 20
+    },
+    "CE-3300": {
+     "unit_price": 118.0,
+     "kind": "goods",
+     "qty": 8
+    }
+   }
+  },
+  "PO-4500443": {
+   "id": "PO-4500443",
+   "vendor_id": "V03",
+   "lines": {
+    "FM-CAL": {
+     "unit_price": 145.0,
+     "kind": "service",
+     "qty": 4
+    }
+   }
+  },
+  "PO-4500450": {
+   "id": "PO-4500450",
+   "vendor_id": "V02",
+   "lines": {
+    "PS-200": {
+     "unit_price": 89.9,
+     "kind": "goods",
+     "qty": 4
+    },
+    "PS-410": {
+     "unit_price": 54.25,
+     "kind": "goods",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500457": {
+   "id": "PO-4500457",
+   "vendor_id": "V01",
+   "lines": {
+    "CE-1020": {
+     "unit_price": 64.5,
+     "kind": "goods",
+     "qty": 10
+    },
+    "CE-0510": {
+     "unit_price": 412.0,
+     "kind": "goods",
+     "qty": 3
+    },
+    "CE-3300": {
+     "unit_price": 118.0,
+     "kind": "goods",
+     "qty": 2
+    }
+   }
+  },
+  "PO-4500464": {
+   "id": "PO-4500464",
+   "vendor_id": "V04",
+   "lines": {
+    "NC-25": {
+     "unit_price": 18.4,
+     "kind": "goods",
+     "qty": 20
+    },
+    "NC-44": {
+     "unit_price": 41.2,
+     "kind": "goods",
+     "qty": 8
+    },
+    "NC-90": {
+     "unit_price": 12.85,
+     "kind": "goods",
+     "qty": 6
+    }
+   }
+  },
+  "PO-4500471": {
+   "id": "PO-4500471",
+   "vendor_id": "V02",
+   "lines": {
+    "PS-905": {
+     "unit_price": 139.0,
+     "kind": "goods",
+     "qty": 4
+    },
+    "PS-410": {
+     "unit_price": 54.25,
+     "kind": "goods",
+     "qty": 3
+    },
+    "PS-200": {
+     "unit_price": 89.9,
+     "kind": "goods",
+     "qty": 4
+    }
+   }
+  },
+  "PO-4500478": {
+   "id": "PO-4500478",
+   "vendor_id": "V01",
+   "lines": {
+    "CE-7781": {
+     "unit_price": 96.75,
+     "kind": "goods",
+     "qty": 1
+    },
+    "CE-1020": {
+     "unit_price": 64.5,
+     "kind": "goods",
+     "qty": 1
+    }
+   }
+  },
+  "PO-4500485": {
+   "id": "PO-4500485",
+   "vendor_id": "V02",
+   "lines": {
+    "PS-200": {
+     "unit_price": 89.9,
+     "kind": "goods",
+     "qty": 1
+    },
+    "PS-905": {
+     "unit_price": 139.0,
+     "kind": "goods",
+     "qty": 10
+    }
+   }
+  },
+  "PO-4500492": {
+   "id": "PO-4500492",
+   "vendor_id": "V08",
+   "lines": {
+    "WC-DAY": {
+     "unit_price": 2450.0,
+     "kind": "service",
+     "qty": 2
+    },
+    "WC-MOB": {
+     "unit_price": 600.0,
+     "kind": "service",
+     "qty": 2
+    }
+   }
+  },
+  "PO-4500499": {
+   "id": "PO-4500499",
+   "vendor_id": "V04",
+   "lines": {
+    "NC-90": {
+     "unit_price": 12.85,
+     "kind": "goods",
+     "qty": 2
+    }
+   }
+  },
+  "PO-4500506": {
+   "id": "PO-4500506",
+   "vendor_id": "V04",
+   "lines": {
+    "NC-25": {
+     "unit_price": 18.4,
+     "kind": "goods",
+     "qty": 10
+    },
+    "NC-90": {
+     "unit_price": 12.85,
+     "kind": "goods",
+     "qty": 8
+    },
+    "NC-44": {
+     "unit_price": 41.2,
+     "kind": "goods",
+     "qty": 20
+    }
+   }
+  },
+  "PO-4500513": {
+   "id": "PO-4500513",
+   "vendor_id": "V01",
+   "lines": {
+    "CE-7781": {
+     "unit_price": 96.75,
+     "kind": "goods",
+     "qty": 12
+    },
+    "CE-1020": {
+     "unit_price": 64.5,
+     "kind": "goods",
+     "qty": 2
+    }
+   }
+  },
+  "PO-4500520": {
+   "id": "PO-4500520",
+   "vendor_id": "V07",
+   "lines": {
+    "GO-PAPER": {
+     "unit_price": 48.99,
+     "kind": "goods",
+     "qty": 12
+    },
+    "GO-TONER": {
+     "unit_price": 132.5,
+     "kind": "goods",
+     "qty": 2
+    }
+   }
+  }
+ },
+ "receipts": {
+  "PO-4500107": {
+   "GO-PAPER": 8,
+   "GO-TONER": 2
+  },
+  "PO-4500114": {
+   "DF-HR": 1
+  },
+  "PO-4500121": {
+   "FM-INS": 1
+  },
+  "PO-4500128": {
+   "SM-FOOT": 10,
+   "SM-RAIL": 1
+  },
+  "PO-4500135": {
+   "NC-90": 12,
+   "NC-44": 5
+  },
+  "PO-4500142": {
+   "CE-1020": 6,
+   "CE-7781": 12
+  },
+  "PO-4500149": {
+   "EV-PED": 6
+  },
+  "PO-4500156": {
+   "BE-HR": 1,
+   "BE-STAMP": 8
+  },
+  "PO-4500163": {
+   "BE-STAMP": 1,
+   "BE-HR": 16
+  },
+  "PO-4500170": {
+   "DF-HR": 1
+  },
+  "PO-4500177": {
+   "GO-PAPER": 20,
+   "GO-TONER": 3
+  },
+  "PO-4500184": {
+   "WC-MOB": 6,
+   "WC-DAY": 1
+  },
+  "PO-4500191": {
+   "SM-RAIL": 10
+  },
+  "PO-4500198": {
+   "PS-905": 5,
+   "PS-200": 6
+  },
+  "PO-4500205": {
+   "BE-STAMP": 8,
+   "BE-HR": 1
+  },
+  "PO-4500212": {
+   "BE-STAMP": 16,
+   "BE-HR": 4
+  },
+  "PO-4500219": {
+   "FM-CAL": 4
+  },
+  "PO-4500226": {
+   "FM-INS": 16,
+   "FM-CAL": 1
+  },
+  "PO-4500233": {
+   "NC-25": 4,
+   "NC-44": 3,
+   "NC-90": 1
+  },
+  "PO-4500240": {
+   "NC-25": 6,
+   "NC-90": 8,
+   "NC-44": 20
+  },
+  "PO-4500247": {
+   "SM-CLAMP": 8
+  },
+  "PO-4500254": {
+   "CE-0510": 12,
+   "CE-1020": 12,
+   "CE-3300": 6
+  },
+  "PO-4500261": {
+   "GO-TONER": 3,
+   "GO-PAPER": 20
+  },
+  "PO-4500268": {
+   "DF-HR": 16
+  },
+  "PO-4500275": {
+   "SM-FOOT": 8,
+   "SM-CLAMP": 4,
+   "SM-RAIL": 10
+  },
+  "PO-4500282": {
+   "DF-HR": 4,
+   "DF-PM": 6
+  },
+  "PO-4500289": {
+   "WC-DAY": 16
+  },
+  "PO-4500296": {
+   "FM-CAL": 8,
+   "FM-INS": 8
+  },
+  "PO-4500303": {
+   "BE-STAMP": 8,
+   "BE-HR": 16
+  },
+  "PO-4500310": {
+   "BE-STAMP": 16,
+   "BE-HR": 8
+  },
+  "PO-4500317": {
+   "CE-7781": 2,
+   "CE-0510": 12
+  },
+  "PO-4500324": {
+   "GO-TONER": 5,
+   "GO-PAPER": 10
+  },
+  "PO-4500331": {
+   "DF-HR": 2,
+   "DF-PM": 2
+  },
+  "PO-4500338": {
+   "EV-PED": 20
+  },
+  "PO-4500345": {
+   "BE-HR": 16
+  },
+  "PO-4500352": {
+   "WC-DAY": 1
+  },
+  "PO-4500359": {
+   "WC-DAY": 8
+  },
+  "PO-4500366": {
+   "CE-1020": 2,
+   "CE-0510": 5,
+   "CE-3300": 1
+  },
+  "PO-4500373": {
+   "DF-PM": 6
+  },
+  "PO-4500380": {
+   "FM-CAL": 8,
+   "FM-INS": 8
+  },
+  "PO-4500387": {
+   "BE-HR": 4,
+   "BE-STAMP": 6
+  },
+  "PO-4500394": {
+   "PS-905": 20
+  },
+  "PO-4500401": {
+   "SM-FOOT": 1
+  },
+  "PO-4500408": {
+   "GO-PAPER": 2
+  },
+  "PO-4500415": {
+   "SM-CLAMP": 6
+  },
+  "PO-4500422": {
+   "FM-INS": 4,
+   "FM-CAL": 8
+  },
+  "PO-4500429": {
+   "GO-PAPER": 1
+  },
+  "PO-4500436": {
+   "CE-7781": 20,
+   "CE-3300": 8
+  },
+  "PO-4500443": {
+   "FM-CAL": 4
+  },
+  "PO-4500450": {
+   "PS-200": 4,
+   "PS-410": 1
+  },
+  "PO-4500457": {
+   "CE-1020": 10,
+   "CE-0510": 3,
+   "CE-3300": 2
+  },
+  "PO-4500464": {
+   "NC-25": 20,
+   "NC-44": 8,
+   "NC-90": 6
+  },
+  "PO-4500471": {
+   "PS-905": 4,
+   "PS-410": 3,
+   "PS-200": 4
+  },
+  "PO-4500478": {
+   "CE-7781": 1,
+   "CE-1020": 1
+  },
+  "PO-4500485": {
+   "PS-200": 1,
+   "PS-905": 7
+  },
+  "PO-4500492": {
+   "WC-DAY": 2,
+   "WC-MOB": 2
+  },
+  "PO-4500499": {
+   "NC-90": 2
+  },
+  "PO-4500506": {
+   "NC-25": 10,
+   "NC-90": 8,
+   "NC-44": 20
+  },
+  "PO-4500513": {
+   "CE-7781": 12,
+   "CE-1020": 2
+  },
+  "PO-4500520": {
+   "GO-PAPER": 12,
+   "GO-TONER": 2
+  }
+ },
+ "processed": [
+  {
+   "vendor_id": "V04",
+   "invoice_number": "24162",
+   "paid_on": "2026-11-13"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_number": "55844",
+   "paid_on": "2026-10-12"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_number": "A93958",
+   "paid_on": "2026-10-23"
+  },
+  {
+   "vendor_id": "V01",
+   "invoice_number": "INV-18053",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V02",
+   "invoice_number": "INV-74573",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V03",
+   "invoice_number": "INV-42607",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V04",
+   "invoice_number": "INV-16295",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V05",
+   "invoice_number": "INV-36195",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V06",
+   "invoice_number": "INV-47488",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V07",
+   "invoice_number": "INV-58989",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V08",
+   "invoice_number": "INV-22914",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V09",
+   "invoice_number": "INV-19420",
+   "paid_on": "2026-10-15"
+  },
+  {
+   "vendor_id": "V10",
+   "invoice_number": "INV-65125",
+   "paid_on": "2026-10-15"
+  }
+ ]
+}
