@@ -102,4 +102,4 @@ Paying the wrong invoice is expensive, and paying a fraudster's bank account is 
 
 ---
 
-Built by [Rodrigo Reis](https://github.com/rodrigoreisbr-tech). MIT license.
+Built by [Rodrigo Reis](https://github.com/rodrigoreisbr-tech). MIT license. · More projects and case studies at [godatablue.com](https://www.godatablue.com/en/projects/)
